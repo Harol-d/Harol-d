@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/static/v1?message=php&logo=php&label=&color=777BB4&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="php logo"/>
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&width=435&lines=Hola%2C+Soy un Desarollador de sofware interesado y apasionado por aprender sobre el mundo de la tecnologia, tanto desde la web, cloud, api's hasta los sistemas operativos. Como hobby principal me gusta personalizar linux, me gusta sentir que el sistema es mio y que soy libre de hacer cualquier cosa en el. Ademas por aprender mas sobre el desarrollo de Software<" alt="Descripción del gráfico">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&lines=Hola%2C+Soy un Desarollador de sofware interesado y apasionado por aprender sobre el mundo de la tecnologia, tanto desde la web, cloud, api's hasta los sistemas operativos. Como hobby principal me gusta personalizar linux, me gusta sentir que el sistema es mio y que soy libre de hacer cualquier cosa en el. Ademas por aprender mas sobre el desarrollo de Software<" alt="Descripción del gráfico">
 
 <h2 align="left">Herramientas de Desarollo</h2>
 <div align="left">
