@@ -1,5 +1,5 @@
 
-<p style="font-family: 'JetBrains Mono';">/p>
+<p style="font-family: 'JetBrains Mono';"></p>
 <h2 align="left" style="font-family: 'JetBrains Mono';">Lenguajes</h2>
 
 ###
