@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/static/v1?message=Css&logo=CSS&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="css logo"/>
   <img src="https://img.shields.io/static/v1?message=php&logo=php&label=&color=777BB4&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="php logo"/>
 </div>
+![Texto animado](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&width=435&lines=Hola%2C+soy+desarrollador+de+software;Bienvenido+a+mi+repositorio)
 
 <h2 align="left">Herramientas de Desarollo</h2>
 <div align="left">
